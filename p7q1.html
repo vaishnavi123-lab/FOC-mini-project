@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Media Query Task</title>
+    <style>
+
+        .colourchanging {
+            height: 200px;
+            width: 200px;
+            background-color: black; /* default */
+        }
+
+        /* less than 300px */
+        @media (max-width: 299px) {
+            .colourchanging {
+                background-color: green;
+            }
+        }
+
+        /* 300px to 400px */
+        @media (min-width: 300px) and (max-width: 400px) {
+            .colourchanging {
+                background-color: pink;
+            }
+        }
+
+        /* 401px to 600px */
+        @media (min-width: 401px) and (max-width: 600px) {
+            .colourchanging {
+                background-color: red;
+            }
+        }
+
+        /* above 600px */
+        @media (min-width: 601px) {
+            .colourchanging {
+                background-color: blue;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="colourchanging"></div>
+
+</body>
+</html>
